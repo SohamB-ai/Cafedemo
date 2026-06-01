@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brussels Brewery - Curated Menu</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#f0ede9",
+                        "secondary": "#705a45",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#7a3000",
+                        "on-primary-fixed-variant": "#663c2b",
+                        "tertiary-fixed": "#ffdbcc",
+                        "paper-white": "#FFFFFF",
+                        "on-primary-container": "#c8917b",
+                        "on-tertiary-container": "#f37d3e",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#f5b9a2",
+                        "on-secondary-fixed": "#281807",
+                        "on-error": "#ffffff",
+                        "primary-container": "#512b1b",
+                        "secondary-container": "#fcddc1",
+                        "on-secondary-container": "#77604a",
+                        "on-background": "#1c1c19",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1c1c19",
+                        "inverse-on-surface": "#f3f0eb",
+                        "cream-latte": "#E8D8B6",
+                        "error": "#ba1a1a",
+                        "surface": "#fcf9f4",
+                        "on-surface-variant": "#51443f",
+                        "surface-container-low": "#f6f3ee",
+                        "tertiary-fixed-dim": "#ffb693",
+                        "surface-bright": "#fcf9f4",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#fcddc1",
+                        "outline": "#84746e",
+                        "on-tertiary-fixed": "#351000",
+                        "on-primary-fixed": "#321205",
+                        "surface-container-high": "#ebe8e3",
+                        "inverse-surface": "#31302d",
+                        "espresso-deep": "#11100F",
+                        "tertiary": "#3c1400",
+                        "surface-container-highest": "#e5e2dd",
+                        "inverse-primary": "#f5b9a2",
+                        "secondary-fixed-dim": "#dec1a7",
+                        "primary-fixed": "#ffdbce",
+                        "toasted-tan": "#C8BA9F",
+                        "outline-variant": "#d6c2bc",
+                        "tertiary-container": "#5e2300",
+                        "on-secondary-fixed-variant": "#57432f",
+                        "surface-dim": "#dcdad5",
+                        "background": "#fcf9f4",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#815341",
+                        "on-primary": "#ffffff",
+                        "primary": "#371608",
+                        "surface-variant": "#e5e2dd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["EB Garamond"],
+                        "headline-lg-mobile": ["EB Garamond"],
+                        "headline-md": ["EB Garamond"],
+                        "headline-lg": ["EB Garamond"],
+                        "body-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .menu-leader {
+            border-bottom: 2px dotted #C8BA9F;
+            flex-grow: 1;
+            margin: 0 16px;
+            position: relative;
+            top: -6px;
+        }
+    </style>
+</head>
+<body class="text-on-background font-body-md antialiased selection:bg-primary selection:text-paper-white" style="background-color: #CEB298;">
+<!-- Top Navigation -->
+<header class="dark:bg-espresso-deep/80 backdrop-blur-md docked full-width top-0 sticky z-50 flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20 transition-all duration-300 bg-[#CEB298]/90">
+<div class="flex items-center gap-2 scale-95 active:scale-90 transition-transform cursor-pointer hover:opacity-80 transition-all duration-300">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="coffee" style="font-variation-settings: 'FILL' 1;">coffee</span>
+<span class="font-headline-md text-headline-md font-medium text-primary dark:text-primary-fixed tracking-tight">Brussels Brewery</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-sm text-label-sm uppercase tracking-widest hover:opacity-80 transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Menu</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm uppercase tracking-widest hover:opacity-80 transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Our Story</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm uppercase tracking-widest hover:opacity-80 transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Locations</a>
+</nav>
+<div class="flex items-center">
+<button class="bg-tertiary text-paper-white px-6 py-2 rounded-lg font-label-sm text-label-sm uppercase tracking-widest hover:bg-tertiary-container transition-colors duration-300 scale-95 active:scale-90 transition-transform shadow-md shadow-tertiary/20">
+                Order Now
+            </button>
+</div>
+</header>
+<main class="w-full">
+<!-- Hero Section -->
+<section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-gutter pt-24 pb-16 flex flex-col items-center text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Our Curated Menu</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Discover our selection of handcrafted beverages and artisanal treats, thoughtfully prepared with locally sourced ingredients.</p>
+</section>
+<!-- Menu Categories -->
+<section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-gutter pb-section-gap grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-gutter">
+<!-- Handcrafted Coffee -->
+<div class="lg:col-span-8 lg:col-start-3 rounded-xl p-8 md:p-12 shadow-[0_20px_40px_-15px_rgba(55,22,8,0.05)] border border-surface-variant relative overflow-hidden bg-white/40"><div class="absolute top-0 right-0 p-8 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-9xl text-primary" style="font-size: 160px; font-variation-settings: 'FILL' 1;">coffee_maker</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8 border-b border-toasted-tan/30 pb-4 relative z-10">Handcrafted Coffee</h2>
+<div class="flex flex-col gap-8 relative z-10">
+<div class="group">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary group-hover:text-primary transition-colors">Brussels Espresso</h3>
+<div class="menu-leader"></div>
+<span class="font-body-lg text-body-lg text-primary font-medium">‑3.50</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Our signature organic blend, roasted over open flame. Rich, dark, and intensely aromatic.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary group-hover:text-primary transition-colors">Oat Milk Cortado</h3>
+<div class="menu-leader"></div>
+<span class="font-body-lg text-body-lg text-primary font-medium">‑4.20</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Equal parts espresso and perfectly steamed oat milk, creating a velvety texture with a touch of sweetness.</p>
+<div class="mt-2 flex gap-2">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-[10px] uppercase tracking-wider">Vegan</span>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary group-hover:text-primary transition-colors">Pour Over (Single Origin)</h3>
+<div class="menu-leader"></div>
+<span class="font-body-lg text-body-lg text-primary font-medium">‑5.50</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Carefully brewed Ethiopian Yirgacheffe, featuring bright floral notes and a clean, tea-like finish. Ask about today's roast.</p>
+</div>
+</div></div>
+<!-- Fresh Pastries -->
+<div class="lg:col-span-8 lg:col-start-3 bg-cream-latte/20 rounded-xl p-8 md:p-12 shadow-[0_20px_40px_-15px_rgba(55,22,8,0.05)] border border-cream-latte/50 relative overflow-hidden mt-8">
+<div class="absolute bottom-0 right-0 p-8 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-9xl text-primary" style="font-size: 160px; font-variation-settings: 'FILL' 1;">bakery_dining</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8 border-b border-toasted-tan/30 pb-4 relative z-10">Fresh Pastries</h2>
+<div class="flex flex-col gap-8 relative z-10">
+<div class="group">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary group-hover:text-primary transition-colors">Classic Butter Croissant</h3>
+<div class="menu-leader"></div>
+<span class="font-body-lg text-body-lg text-primary font-medium">€3.00</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Flaky, golden, and baked fresh every morning using traditional French butter.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary group-hover:text-primary transition-colors">Almond Pain au Chocolat</h3>
+<div class="menu-leader"></div>
+<span class="font-body-lg text-body-lg text-primary font-medium">€4.50</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Filled with dark Belgian chocolate, topped with frangipane and toasted almonds.</p>
+</div>
+</div>
+</div>
+<!-- Savory Bites -->
+<div class="lg:col-span-8 lg:col-start-3 rounded-xl p-8 md:p-12 shadow-[0_20px_40px_-15px_rgba(55,22,8,0.05)] border border-surface-variant relative overflow-hidden mt-8 bg-white/40">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8 border-b border-toasted-tan/30 pb-4 relative z-10">Savory Bites</h2>
+<div class="flex flex-col gap-8 relative z-10">
+<div class="group">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary group-hover:text-primary transition-colors">Avocado Tartine</h3>
+<div class="menu-leader"></div>
+<span class="font-body-lg text-body-lg text-primary font-medium">€9.50</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Smashed avocado on toasted sourdough with chili flakes, lemon zest, and microgreens.</p>
+<div class="mt-2 flex gap-2">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-[10px] uppercase tracking-wider">Vegan</span>
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-full font-label-sm text-[10px] uppercase tracking-wider">Gluten-Free Available</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-espresso-deep dark:bg-espresso-deep w-full pt-section-gap pb-8 mt-auto">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-paper-white" data-icon="coffee" style="font-variation-settings: 'FILL' 1;">coffee</span>
+<span class="font-headline-md text-headline-md text-paper-white tracking-tight">Brussels Brewery</span>
+</div>
+<p class="text-toasted-tan font-body-md text-body-md max-w-xs mt-4">Brewed To Perfection, Served With Love. Experience the soul of Brussels in every cup.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm text-paper-white uppercase tracking-widest mb-2">Explore</h4>
+<nav class="flex flex-col gap-3">
+<a class="text-paper-white underline font-body-md text-body-md hover:text-tertiary-fixed transition-colors opacity-90 hover:opacity-100" href="#">Menu</a>
+<a class="text-toasted-tan hover:text-paper-white transition-colors font-body-md text-body-md hover:text-tertiary-fixed transition-colors opacity-90 hover:opacity-100" href="#">Our Story</a>
+<a class="text-toasted-tan hover:text-paper-white transition-colors font-body-md text-body-md hover:text-tertiary-fixed transition-colors opacity-90 hover:opacity-100" href="#">Locations</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm text-paper-white uppercase tracking-widest mb-2">Connect</h4>
+<nav class="flex flex-col gap-3">
+<a class="text-toasted-tan hover:text-paper-white transition-colors font-body-md text-body-md hover:text-tertiary-fixed transition-colors opacity-90 hover:opacity-100" href="#">Contact</a>
+<a class="text-toasted-tan hover:text-paper-white transition-colors font-body-md text-body-md hover:text-tertiary-fixed transition-colors opacity-90 hover:opacity-100" href="#">Newsletter</a>
+<a class="text-toasted-tan hover:text-paper-white transition-colors font-body-md text-body-md hover:text-tertiary-fixed transition-colors opacity-90 hover:opacity-100" href="#">Privacy Policy</a>
+</nav>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter mt-16 pt-8 border-t border-toasted-tan/20 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-toasted-tan text-sm">© 2024 Brussels Brewery. All Rights Reserved.</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brussels Brewery - Homepage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#f0ede9",
+                      "secondary": "#705a45",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#7a3000",
+                      "on-primary-fixed-variant": "#663c2b",
+                      "tertiary-fixed": "#ffdbcc",
+                      "paper-white": "#FFFFFF",
+                      "on-primary-container": "#c8917b",
+                      "on-tertiary-container": "#f37d3e",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed-dim": "#f5b9a2",
+                      "on-secondary-fixed": "#281807",
+                      "on-error": "#ffffff",
+                      "primary-container": "#512b1b",
+                      "secondary-container": "#fcddc1",
+                      "on-secondary-container": "#77604a",
+                      "on-background": "#1c1c19",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#1c1c19",
+                      "inverse-on-surface": "#f3f0eb",
+                      "cream-latte": "#E8D8B6",
+                      "error": "#ba1a1a",
+                      "surface": "#fcf9f4",
+                      "on-surface-variant": "#51443f",
+                      "surface-container-low": "#f6f3ee",
+                      "tertiary-fixed-dim": "#ffb693",
+                      "surface-bright": "#fcf9f4",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed": "#fcddc1",
+                      "outline": "#84746e",
+                      "on-tertiary-fixed": "#351000",
+                      "on-primary-fixed": "#321205",
+                      "surface-container-high": "#ebe8e3",
+                      "inverse-surface": "#31302d",
+                      "espresso-deep": "#11100F",
+                      "tertiary": "#3c1400",
+                      "surface-container-highest": "#e5e2dd",
+                      "inverse-primary": "#f5b9a2",
+                      "secondary-fixed-dim": "#dec1a7",
+                      "primary-fixed": "#ffdbce",
+                      "toasted-tan": "#C8BA9F",
+                      "outline-variant": "#d6c2bc",
+                      "tertiary-container": "#5e2300",
+                      "on-secondary-fixed-variant": "#57432f",
+                      "surface-dim": "#dcdad5",
+                      "background": "#fcf9f4",
+                      "on-error-container": "#93000a",
+                      "surface-tint": "#815341",
+                      "on-primary": "#ffffff",
+                      "primary": "#371608",
+                      "surface-variant": "#e5e2dd"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-gap": "120px",
+                      "margin-mobile": "16px",
+                      "container-max": "1280px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "EB Garamond"
+                      ],
+                      "headline-lg-mobile": [
+                              "EB Garamond"
+                      ],
+                      "headline-md": [
+                              "EB Garamond"
+                      ],
+                      "headline-lg": [
+                              "EB Garamond"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "72px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* Animations */
+        @media (prefers-reduced-motion: no-preference) {
+          @keyframes fadeInUp {
+            from {
+              opacity: 0;
+              transform: translateY(30px);
+            }
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+
+          @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+          }
+
+          @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+          }
+
+          .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+          }
+
+          .animate-fade-in {
+            animation: fadeIn 1.2s ease-out forwards;
+            opacity: 0;
+          }
+
+          .animate-float {
+            animation: float 6s ease-in-out infinite;
+          }
+
+          .delay-100 { animation-delay: 100ms; }
+          .delay-200 { animation-delay: 200ms; }
+          .delay-300 { animation-delay: 300ms; }
+
+          /* Scroll Reveal */
+          .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+          }
+
+          .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+    </style>
+</head>
+<body class="bg-warm-parchment text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 dark:bg-espresso-deep/80 backdrop-blur-md docked full-width top-0 sticky z-50 bg-transparent flat no shadows flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20 transition-all duration-300">
+<div class="flex items-center gap-2 scale-95 active:scale-90 transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="coffee_maker">coffee_maker</span>
+<span class="font-headline-md text-headline-md font-medium text-primary dark:text-primary-fixed uppercase tracking-wider">Brussels Brewery</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80" href="#">Menu</a>
+<a class="font-label-sm text-label-sm text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 hover:opacity-80" href="#">Our Story</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80" href="#">Locations</a>
+</div>
+<div class="hidden md:block scale-95 active:scale-90 transition-transform">
+<button class="bg-primary text-paper-white font-label-sm text-label-sm px-6 py-2.5 rounded-lg hover:opacity-90 transition-all duration-300">Order Now</button>
+</div>
+<!-- Mobile Menu Toggle (Visual Only for this task) -->
+<button class="md:hidden text-primary transition-transform hover:scale-110 duration-300">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</nav>
+<!-- Hero Section -->
+<section class="relative bg-cream-latte min-h-[819px] flex items-center pt-20">
+<div class="absolute inset-0 overflow-hidden z-0 animate-fade-in">
+<img alt="Overhead view of a ceramic cup of dark espresso coffee sitting on a minimalist beige saucer, bathed in warm, soft, natural morning light creating long elegant shadows. The mood is calm, artisanal, and refined, perfectly matching a cozy, premium cafe aesthetic." class="w-full h-full object-cover opacity-60 mix-blend-multiply" data-alt="Overhead view of a ceramic cup of dark espresso coffee sitting on a minimalist beige saucer, bathed in warm, soft, natural morning light creating long elegant shadows. The mood is calm, artisanal, and refined, perfectly matching a cozy, premium cafe aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3OtilESlxjeMTwHkJuOW-WNUoCFcflY5aGV2UKr0zAwmn6DvnlHqO-fgbbTmppiIA7L-IGcbbEvIWRWfT3Q3GqXOlqMEFXw8-dwXI3FTTDPo_3MzWEHLWCIMLcgenYTklvQKFVzJWOij8CTdqmW6AWFyyDx8QP7RZOadevYMUAyK62P2BYqYo9EgSK5W2x6vJYYOSnJve8b8AwNp7FrS4lW4PMLOGVWtNr7ZT3mUwcpfUQ7dGoO3BsgAwiybLDpr3ryyqVEcTjMY"/>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter relative z-10 w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col items-start gap-6">
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-primary max-w-lg leading-tight animate-fade-in-up">Brewed To Perfection,<br/>Served With Love</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md animate-fade-in-up delay-100">Indulge in handcrafted coffee, freshly baked pastries, and a welcoming atmosphere designed to inspire and unwind.</p>
+<div class="flex gap-4 mt-4 animate-fade-in-up delay-200">
+<button class="bg-primary text-paper-white font-label-sm text-label-sm px-8 py-3 rounded-lg hover:opacity-90 hover:-translate-y-0.5 transition-all duration-300 shadow-sm">Order Online</button>
+<button class="border border-outline text-primary font-label-sm text-label-sm px-8 py-3 rounded-lg hover:bg-surface-container hover:-translate-y-0.5 transition-all duration-300 shadow-sm bg-transparent">Find a Location</button>
+</div>
+</div>
+<!-- Empty column for layout balance allowing image to shine -->
+<div class="hidden md:block"></div>
+</div>
+</section>
+<!-- Handmade Just For You Section -->
+<section class="bg-espresso-deep py-section-gap text-paper-white">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter reveal">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative rounded-xl overflow-hidden shadow-2xl aspect-[4/3] animate-float">
+<img alt="Minimalist composition of organic coffee beans pouring out of a simple, unbranded kraft paper bag next to two stark white ceramic takeaway cups. Set against a soft, warm beige background. Lighting is soft and highly directed, creating long, dramatic shadows. Artisanal and refined craft aesthetic." class="w-full h-full object-cover" data-alt="Minimalist composition of organic coffee beans pouring out of a simple, unbranded kraft paper bag next to two stark white ceramic takeaway cups. Set against a soft, warm beige background. Lighting is soft and highly directed, creating long, dramatic shadows. Artisanal and refined craft aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcUaXvaZ-X-0JVDF7itHPMT17cuhtHemCzaffUdMw1Y6vu8WT4ZIqECQsYfCC-bRoBdJESww-4lXDSO_IDXM0dQot8NH3fqidRVzJxHERfGyKEVepOUbPNpYTW4Wp5SwBTWcFFR2Qm-Bagc8qGO3jt0hPMvKG-q9N0kBVl51ex7EHe-iBKtaP85lCmULfxgaOwQug_xm_YOiJ_rgp7Vd-euG772wEZggkyqEsoWSdaivnymR9oZ4-A9koDOEMWROAFOVLcjxOlTgg"/>
+</div>
+<div class="flex flex-col items-start gap-6">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-cream-latte">Handmade Just For You</h2>
+<p class="font-body-md text-body-md text-surface-variant opacity-90">Our organically grown coffee beans are roasted over an open flame in a one-of-a-kind, brick roaster. There’s nothing quite like a cup of Brussels Brewery coffee.</p>
+<button class="mt-4 border border-cream-latte text-cream-latte font-label-sm text-label-sm px-6 py-2.5 rounded-lg hover:bg-cream-latte hover:text-espresso-deep hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2 group">
+                        View our menu <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform duration-300" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Made In Brussels Section -->
+<section class="bg-surface py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter reveal">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col items-start gap-6 md:order-1 order-2">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Made In Brussels</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Welcome to Brussels Brewery, where the charm of Brussels meets the aroma of freshly brewed coffee. Our café is a cozy haven where friends gather, ideas spark, and every sip tells a story.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Come and experience the soul of Brussels in every cup and bite—we can't wait to welcome you!</p>
+<button class="mt-4 border border-primary text-primary font-label-sm text-label-sm px-6 py-2.5 rounded-lg hover:bg-primary hover:text-paper-white hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2 group">
+                        Learn more <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform duration-300" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+</div>
+<div class="relative rounded-xl overflow-hidden shadow-lg aspect-video md:order-2 order-1 group">
+<img alt="Evening view looking into a warm, dimly lit cafe from the outside. The windows reveal cozy seating, hanging globe lights casting a golden hue, and patrons chatting over coffee. The atmosphere is intimate, inviting, and sophisticated, embodying a premium artisanal coffeehouse experience." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Evening view looking into a warm, dimly lit cafe from the outside. The windows reveal cozy seating, hanging globe lights casting a golden hue, and patrons chatting over coffee. The atmosphere is intimate, inviting, and sophisticated, embodying a premium artisanal coffeehouse experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZLbba6vc3ebeIeQcpI2v_ALUsC-HsviaYXTSvxIJPHfRoBy7jZwspUBHxi-8IgED1Hn6Leb_vSKHMxwu7UpU-AxBKwN_ogzhSaY3rolj-LoXk6-4oxU_oCZZ4Gq0kda0DeSw1O72dSfjzemXPt30qv5t0o60o98QqoPQKplzQqVQEknzYtHngOJVhHI1IKh7eKevi8uX-iB7P3KSH7r9DhXaHdhpOHQbiFqidJMpvK16m56bmFF7vX6Z9aXYXHS7jKPtsBzVra_c"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof / Image Grid -->
+<section class="bg-toasted-tan/20 py-16">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter reveal">
+<div class="flex flex-col md:flex-row justify-center items-center gap-12 mb-12">
+<div class="flex items-center gap-4 cursor-pointer group hover:opacity-80 hover:-translate-y-1 transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:scale-110 transition-transform duration-300" data-icon="photo_camera">photo_camera</span>
+<div>
+<div class="font-label-sm text-label-sm text-primary uppercase tracking-widest">#BrusselsCoffee</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-sm">@BrusselsBrewery</div>
+</div>
+</div>
+<div class="hidden md:block w-px h-12 bg-outline/20"></div>
+<div class="flex items-center gap-4 cursor-pointer group hover:opacity-80 hover:-translate-y-1 transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:scale-110 transition-transform duration-300" data-icon="thumb_up">thumb_up</span>
+<div>
+<div class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Follow Us</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-sm">BrusselsBrewery</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-1">
+<div class="aspect-square relative overflow-hidden group">
+<img alt="Close-up flat lay of a fresh, flaky croissant served on a dark slate plate next to a tall glass of iced latte. Roasted coffee beans are scattered artfully on the dark wooden table. Lighting is moody and textured, highlighting the tactile qualities of the food and surface." class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out" data-alt="Close-up flat lay of a fresh, flaky croissant served on a dark slate plate next to a tall glass of iced latte. Roasted coffee beans are scattered artfully on the dark wooden table. Lighting is moody and textured, highlighting the tactile qualities of the food and surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD46yO8qYkQ3y6K9HtLwm0dGR_uJkH_IYgeWalLyurH1LBGdsdMpGCuqXEBASPmd0o1jQcfjLuLUN21UMmohy3o2J1m-qatU6DAdRslycVVYnneuyH7h8NZClsiNIfxixrA_50j5LDT_VKnKugqxKn_1BWBJOdrQrH_KWDb8ftsjNelb_6i3-X54D9i0jWPcDxqu4cSRjrqvyM6WR0emvo-5QwOvZk9ICGGZciuQsjrsRT8XwVZ2JuW35TmIst5DmSQ55Eo_SvQL8w"/>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img alt="Three small glass cups filled with different coffee beverages—an espresso, a macchiato, and a cortado—lined up on a rustic, distressed wooden bar. The lighting is soft and ambient, creating a warm, cozy mood typical of a premium craft coffeehouse." class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out" data-alt="Three small glass cups filled with different coffee beverages—an espresso, a macchiato, and a cortado—lined up on a rustic, distressed wooden bar. The lighting is soft and ambient, creating a warm, cozy mood typical of a premium craft coffeehouse." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNTPJEL22FA4wJ-XnraKrKU-LvcSM0M-qPlanx3c8N60VaXRFOls1TyA-bY2SKpr8Zgmn0sLmLzOWitSvLywl_OEpIcl2LskgNQULhyo-xm88QpTn6E7lKqQ8q6pTQbi3kbZQq8ersqxIAdv9-53UPe4F3-i2tTONJh4nCE2cvUgkg8VDoDIvfiNX5CMKkzUbnk8hya8PE3WCu_d1pyIJxgBd9BXeSSenFhacLY3WUK6Qr_aMV7i14H_Bfu-KiI9rgM-wPKX56Qmc"/>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img alt="Overhead shot of a beautifully poured latte art rosetta in a white ceramic mug, centered on a highly textured, circular, distressed dark wood table. The composition is strictly symmetrical, emphasizing minimalism and artisanal craft." class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out" data-alt="Overhead shot of a beautifully poured latte art rosetta in a white ceramic mug, centered on a highly textured, circular, distressed dark wood table. The composition is strictly symmetrical, emphasizing minimalism and artisanal craft." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzfaUKtEh5f9AgyJBxKd8z4k6twS7fquCpwWEuQRFhcZVdvuCnlTrQb_XtCTOIrXyfr06r4Aw3_X_fYsXRlvSsQHlTP_FyDGXgdidzIK5EU7rny9UiYMNXCKapkB01m17wVi0KsNGwVqHxSJS2m-9vgZ6i-2pxj5iiqlfwGcGjiGXCTYrCMz-4wsJpN7TJI2I_9GQCDgqXn_yWPXqjwGgLIENmr2wwe88YoIAk5WnIOQ6IoSu36e1Ey-ZWYW6K9Y3JcNb8nl1VKZU"/>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img alt="Close-up action shot of a barista's tattooed hands expertly pouring steamed milk from a stainless steel pitcher into a glass cup of espresso, creating latte art. The background is dark and moody, focusing entirely on the craft and warmth of the pour." class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out" data-alt="Close-up action shot of a barista's tattooed hands expertly pouring steamed milk from a stainless steel pitcher into a glass cup of espresso, creating latte art. The background is dark and moody, focusing entirely on the craft and warmth of the pour." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC1RQAJGwyOfh_RqbXqTZsIfTlz7DS0P9Xil0_NNLqyPaDvrEMthgoV3R8GqdjoJWoc1JLH_T-BpP4HyUMnrs8ogmwcTUNof0aG02EDVufOweq9oWxB1h3g-xQ6bcLpKRoCaAaKptxii6Yow6rYBXWlodPhq0-L2y1HI_JfcXOrsTu0ig5_epEtoQv5_Z15lKcpKjBP5UPvxt5m6Ow63i9h_vrutZ6LtRsLDFTmxqH-Hh8TQSNFWxjLUkIlyErQRjra7DEZSW4NNo"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Locations -->
+<section class="bg-surface py-section-gap text-center">
+<div class="reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-12">Locations</h2>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter flex flex-col md:flex-row justify-center gap-12 md:gap-24">
+<div class="flex flex-col items-center gap-2 hover:-translate-y-1 transition-transform duration-300 cursor-default">
+<h3 class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Brussels</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm text-center">
+                    Rue du Midi 45, 1000<br/>
+                    Bruxelles, Belgium
+                </p>
+</div>
+<div class="flex flex-col items-center gap-2 hover:-translate-y-1 transition-transform duration-300 cursor-default">
+<h3 class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Anderlecht</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm text-center">
+                    Pl. De Linde 27, 1070<br/>
+                    Anderlecht, Belgium
+                </p>
+</div>
+<div class="flex flex-col items-center gap-2 hover:-translate-y-1 transition-transform duration-300 cursor-default">
+<h3 class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Machelen</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm text-center">
+                    Dorpsplein 2, 1830<br/>
+                    Machelen, Belgium
+                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-espresso-deep dark:bg-espresso-deep w-full pt-section-gap pb-8">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter reveal">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Brand -->
+<div class="flex flex-col gap-4 items-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-paper-white text-3xl" data-icon="coffee_maker">coffee_maker</span>
+<span class="font-headline-md text-headline-md text-paper-white uppercase tracking-wider text-xl">Brussels Brewery</span>
+</div>
+<p class="font-body-md text-body-md text-surface-variant opacity-80 text-sm mt-2">Brewed To Perfection, Served With Love</p>
+<div class="flex gap-4 mt-6">
+<span class="material-symbols-outlined text-toasted-tan hover:text-paper-white hover:-translate-y-1 cursor-pointer transition-all duration-300" data-icon="camera_alt">camera_alt</span>
+<span class="material-symbols-outlined text-toasted-tan hover:text-paper-white hover:-translate-y-1 cursor-pointer transition-all duration-300" data-icon="share">share</span>
+<span class="material-symbols-outlined text-toasted-tan hover:text-paper-white hover:-translate-y-1 cursor-pointer transition-all duration-300" data-icon="language">language</span>
+</div>
+</div>
+<!-- Newsletter -->
+<div class="flex flex-col gap-4 items-start md:col-span-2">
+<h4 class="font-label-sm text-label-sm text-paper-white uppercase tracking-widest">Join our newsletter to receive exclusive updates, and news!</h4>
+<div class="flex w-full max-w-md mt-2 group focus-within:ring-2 ring-toasted-tan/50 rounded-md transition-shadow duration-300">
+<input class="bg-transparent border border-outline text-paper-white font-body-md px-4 py-2 rounded-l-md focus:outline-none focus:border-toasted-tan w-full transition-colors duration-300" placeholder="Enter Your Email" type="email"/>
+<button class="bg-cream-latte text-espresso-deep font-label-sm px-6 py-2 rounded-r-md hover:bg-white transition-colors duration-300">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-outline/20 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-toasted-tan text-sm text-center md:text-left">© 2024 Brussels Brewery. All Rights Reserved.</p>
+<div class="flex gap-6">
+<a class="font-body-md text-body-md text-toasted-tan hover:text-paper-white text-sm hover:text-tertiary-fixed opacity-90 hover:opacity-100 transition-all duration-300" href="#">Privacy</a>
+<a class="font-body-md text-body-md text-toasted-tan hover:text-paper-white text-sm hover:text-tertiary-fixed opacity-90 hover:opacity-100 transition-all duration-300" href="#">Terms</a>
+<a class="font-body-md text-body-md text-toasted-tan hover:text-paper-white text-sm hover:text-tertiary-fixed opacity-90 hover:opacity-100 transition-all duration-300" href="#">Cookies</a>
+</div>
+<p class="font-body-md text-body-md text-toasted-tan text-xs text-center md:text-right opacity-50">Powered by CMDDigital</p>
+</div>
+</div>
+</footer>
+<script>
+    // Intersection Observer for scroll animations
+    document.addEventListener("DOMContentLoaded", function() {
+        // Respect prefers-reduced-motion
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        
+        if (prefersReducedMotion) {
+            // Un-hide all animated elements if reduced motion is preferred
+            document.querySelectorAll('.reveal').forEach(el => el.classList.add('active'));
+            document.querySelectorAll('.animate-fade-in-up, .animate-fade-in').forEach(el => {
+                el.style.opacity = '1';
+                el.style.animation = 'none';
+            });
+            return;
+        }
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15 // Trigger when 15% of the element is visible
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Only animate once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach((element) => {
+            observer.observe(element);
+        });
+    });
+</script>
+</body></html>
